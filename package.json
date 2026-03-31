@@ -1,0 +1,18 @@
+{
+  "name": "agentic-sdk",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=packages/agentic-sdk && npm run build:css --workspace=packages/agentic-chat",
+    "build:sdk": "npm run build --workspace=packages/agentic-sdk",
+    "build:chat": "npm run build:css --workspace=packages/agentic-chat",
+    "dev:sdk": "npm run dev --workspace=packages/agentic-sdk",
+    "version:all": "npm version patch --workspace=packages/agentic-sdk && npm version patch --workspace=packages/agentic-chat",
+    "publish:all": "npm publish --workspace=packages/agentic-sdk && npm publish --workspace=packages/agentic-chat"
+  },
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}
